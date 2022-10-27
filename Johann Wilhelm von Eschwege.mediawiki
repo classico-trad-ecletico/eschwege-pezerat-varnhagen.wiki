@@ -1,204 +1,5 @@
 = Johann Wilhelm von Eschwege =
 
-{{Info/TechNetEMPIRE 
-<!-- dados da imagem(s) -->
-|nome = <big><!-- nome da pessoa --></big> Guilherme de Eschwege
-
-|nome_completo =Wilhelm Ludwig Freiherr von Eschwege
- 
-|nome_outras_grafias = <!-- nome escrito na língua original ex: (em [[Língua Árabe|árabe]] '''الله''' {{pronúncia|Ar-allah.ogg}}, ''allāh'', "O Deus", "A Divindade") --> Wilhelm Ludwig von Eschwege, Guilherme Ludovico, Guilherme Luís de Eschwege, de Eschssege ou Eschevge, Guilherme Barão de Eshwege, Guilherme Barão d'Eschivge
-|imagem = <!-- arquivo de imagem ex.: LuisaTodi.png -->
-|imagem_tamanho = <!-- tamanho fixo da imagem ex.: 200px -->
-|imagem_legenda = <!-- legenda abaixo da imagem ex.: Sigmund Freud, por Max Halberstadt, em 1922.<ref>{{citar web|url=http://www.nytstore.com/ProdDetail.aspx?prodId=2694|titulo=Sigmund Freud - 1922|publicado=[[The New York Times|The New York Times Store]]|lingua=inglês|acessodata=02-04-2010}}</ref> -->
-|legenda = <!-- legenda abaixo da imagem para complementar ex.: pintura feita por [[Élisabeth-Louise Vigée-Le Brun|Vigée Le Brun]] em 1785 -->
-|pai = <!-- nome do pai ex.: [[Carlo Bonaparte]] --> Johann Christian Ludwig von Eschwege
-|mãe = <!-- nome da mãe ex.: [[Maria Letícia Ramolino]] -->
-|irmãos = <!-- nome dos irmãos ex.: [[Eduardo Caido]]-->
-|cônjuge = <!-- nome do cônjuge ex.: [[Coitadinha da Silva]] -->
-|filhos = <!-- nome e data de nascimento dos filhos ex.: [[Eduardo Caido]] nascido em {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_nascimento = <!-- adicione data do nascimento ex.: {{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|10|11|1777}} 
-|local_nascimento = <!-- adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Lisboa, Lisboa, Portugal]] ou [[Portugal]]--> [[Aue bei Eschwege, condado de Hesse-Kassel, Alemanha]]
-|data_morte = <!-- data da morte ex.: {{dtext|9|1|1753}} ou {{dtext|||1753}} -->{{dtext|1|2|1855}} 
-|local_morte = <!-- adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Lisboa, Lisboa, Portugal]] ou [[Portugal]]--> [[Wolsfsanger bei Kassel, condado de Hesse-Kassel, Alemanha]]
-|local_enterramento = <!-- adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Lisboa, Lisboa, Portugal]] ou [[Portugal]] -->
-|religião = <!-- fé ex.: [[Doutrina Espírita|Espírita]] -->
-|sexo = <!-- sexo ex.: masculino --> masculino
-
-<!-- Residência (Pode ir até 9)-->
-|residência1 = <!-- residência oficial. adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex.: [[Lisboa, Lisboa, Portugal]] ou [[Portugal]]--> [[Göttingen, Alemanha]]
-|data_inicio_residência1 = <!-- data do período em que residiu na residência 1 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1796}}
-|data_fim_residência1 = <!-- data do período em que residiu na residência 1 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1799}}
-
-|residência2 = <!-- residência oficial. adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex.: [[Lisboa, Lisboa, Portugal]] ou [[Portugal]]--> [[Marburg, Alemanha]]
-|data_inicio_residência2 = <!-- data do período em que residiu na residência 2 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1799}}
-|data_fim_residência2 = <!-- data do período em que residiu na residência 2 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1800}}
-
-|residência3 = <!-- residência oficial. adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex.: [[Lisboa, Lisboa, Portugal]] ou [[Portugal]]--> [[Maciço do Harz, Saxônia, Alemanha]]
-|data_inicio_residência3 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1800}}
-|data_fim_residência3 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1803}}
-
-|residência4 = <!-- residência oficial. adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex.: [[Lisboa, Lisboa, Portugal]] ou [[Portugal]]--> [[Figueiró dos Vinhos, Portugal]]
-|data_inicio_residência4 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext||08|1803}}
-|data_fim_residência4 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1809}}
-
-|residência5 = <!-- residência oficial. adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex.: [[Lisboa, Lisboa, Portugal]] ou [[Portugal]]--> [[Rio de Janeiro, Rio de Janeiro, Brasil]]
-|data_inicio_residência5 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1810}}
-|data_fim_residência5 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1811}}
-
-|residência6 = <!-- residência oficial. adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex.: [[Lisboa, Lisboa, Portugal]] ou [[Portugal]]--> [[Minas Gerais, Brasil]]
-|data_inicio_residência6 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1811}}
-|data_fim_residência6 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1812}}
-
-|residência7 = <!-- residência oficial. adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex.: [[Lisboa, Lisboa, Portugal]] ou [[Portugal]]--> [[São Paulo (estado), Brasil]]
-|data_inicio_residência7 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> 
-|data_fim_residência7 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|residência8 = <!-- residência oficial. adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex.: [[Lisboa, Lisboa, Portugal]] ou [[Portugal]]--> [[Portugal]]
-|data_inicio_residência8 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1824}}}
-|data_fim_residência8 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1829}}}
-
-|residência9 = <!-- residência oficial. adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex.: [[Lisboa, Lisboa, Portugal]] ou [[Portugal]]--> [[Portugal]]
-|data_inicio_residência9 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1835}}
-|data_fim_residência9 = <!-- data do período em que residiu na residência 3 ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1850}}
-
-<!-- Formação (Pode ir até 3)-->
-|Formação_1	= <!-- informações sobre a formação 1 : Aula de Fortificação -->Gymnasium
-|Instituição_de_Formação_1	= <!-- Instituição de Ensino da formação 1: Instituição_de_Formação_1 ex:[[Academia Militar da Corte]] -->
-|local_de_formação_1 = <!-- local de formação, só preencher caso não se saiba instituição -->Eisenach
-|data_inicio_formação_1	= <!--data data de início ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}}-->
-|data_fim_formação_1 = <!-- data de fim {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Formação_2	= <!-- informações sobre a formação 2 [[Aula de Fortificação]] -->Mineralogia e metalurgia
-|Instituição_de_Formação_2	= <!-- Instituição de Ensino da formação [[Instituição_de_Formação_2]]-->[[Universidade de Göttingen]]
-|local_de_formação_2 = <!-- local de formação, só preencher caso não se saiba instituição -->
-|data_inicio_formação_2	=<!-- data data de início ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_formação_2 = <!-- data de fim {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Formação_3	= <!-- informações sobre a formação 3 [[Aula de Fortificação]] -->Mineralogia e metalurgia
-|Instituição_de_Formação_3	= <!-- Instituição de Ensino da formação [[Instituição_de_Formação_2]]-->[[Universidade de Marburg]]
-|local_de_formação_3 = <!-- local de formação, só preencher caso não se saiba instituição -->
-|data_inicio_formação_3	=<!-- data data de início ex.:{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_formação_3 = <!-- data de fim {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-<!-- Posto-carreira militar (pode ir até 9)--> 
-|Posto_1	= <!-- informações sobre o posto 1: Tenente --> Capitão
-|Arma_1		= <!-- informações sobre a arma 1: Artilharia --> Artilharia
-|data_posto_1	= <!-- data do posto{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1807}}
-|data_fim_posto_1	= <!-- data de fim do posto {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Posto_2	= <!-- informações sobre o posto 2: Capitão -->
-|Arma_2	= <!-- informações sobre a arma 2: Artilharia -->
-|data_posto_2	= <!-- data do posto {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_posto_2	= <!-- data de fim do posto {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Posto_3	= <!-- informações sobre o posto 3: Capitão -->
-|Arma_3	= <!-- informações sobre a arma 3: Artilharia --> 
-|data_posto_3	= <!-- data do posto {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_posto_3	= <!-- data de fim do posto {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-<!-- Cargo (pode ir até 9)-->
-|Cargo_1	= <!-- informações sobre o cargo: Engenheiro chefe de secção --> Mestre condutor
-|Instituição_Cargo_1	= <!-- Instituição do Cargo: [[Instituição_Cargo_1]] --> Reais Ferrarias da Foz de Alge
-|local_cargo_1 = <!-- local do cargo, só preencher caso não se saiba instituição -->
-|data_inicio_cargo_1	= <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext||08|1803}}
-|data_fim_cargo_1 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext||01|1806}}
-
-|Cargo_2	= <!-- informações sobre o cargo: Engenheiro chefe de secção --> Diretor e Inspetor
-|Instituição_Cargo_2	= <!-- Instituição do Cargo: [[Instituição_Cargo_2]] --> Reais Ferrarias da Foz de Alge
-|local_cargo_2 = <!-- local do cargo, só preencher caso não se saiba instituição -->
-|data_inicio_cargo_2	= <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext||01|1806}}
-|data_fim_cargo_2 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1807}}
-
-|Cargo_3	= <!-- informações sobre o cargo 3: Médico --> Diretor
-|Instituição_Cargo_3	= <!-- Instituição do Cargo [[Instituição_Cargo_3]] --> Real Gabinete de Mineralogia
-|local_cargo_3 = <!-- local do cargo, só preencher caso não se saiba instituição -->
-|data_inicio_cargo_3	= <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} |--> {{dtext|||1810}}
-|data_fim_cargo_3 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} --> {{dtext|||1811}}
-
-|Cargo_4	= <!-- informações sobre o cargo 4: Médico -->
-|Instituição_Cargo_4	= <!-- Instituição do Cargo [[Instituição_Cargo_4]] -->
-|local_cargo_4 = <!-- local do cargo, só preencher caso não se saiba instituição -->
-|data_inicio_cargo_4	= <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} |-->
-|data_fim_cargo_4 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Cargo_5	= <!-- informações sobre o cargo 5: Médico -->
-|Instituição_Cargo_5	= <!-- Instituição do Cargo [[Instituição_Cargo_2]] -->
-|local_cargo_5 = <!-- local do cargo, só preencher caso não se saiba instituição -->
-|data_inicio_cargo_5	= <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} |-->
-|data_fim_cargo_5 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Cargo_6	= <!-- informações sobre o cargo 6: Médico --> 
-|Instituição_Cargo_6	= <!-- Instituição do Cargo [[Instituição_Cargo_2]] -->
-|local_cargo_6 = <!-- local do cargo, só preencher caso não se saiba instituição -->
-|data_inicio_cargo_6	= <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}}-->
-|data_fim_cargo_6 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Cargo_7	= <!-- informações sobre o cargo 6: Médico --> 
-|Instituição_Cargo_7	= <!-- Instituição do Cargo [[Instituição_Cargo_2]] -->
-|local_cargo_7 = <!-- local do cargo, só preencher caso não se saiba instituição -->
-|data_inicio_cargo_7	= <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}}-->
-|data_fim_cargo_7 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Cargo_8	= <!-- informações sobre o cargo 6: Médico --> 
-|Instituição_Cargo_8	= <!-- Instituição do Cargo [[Instituição_Cargo_2]] -->
-|local_cargo_8 = <!-- local do cargo, só preencher caso não se saiba instituição -->
-|data_inicio_cargo_8	= <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}}-->
-|data_fim_cargo_8 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Cargo_9	= <!-- informações sobre o cargo 6: Médico --> 
-|Instituição_Cargo_9	= <!-- Instituição do Cargo [[Instituição_Cargo_2]] -->
-|local_cargo_9 = <!-- local do cargo, só preencher caso não se saiba instituição -->
-|data_inicio_cargo_9	= <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}}-->
-|data_fim_cargo_9 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-<!-- Actividades (Pode ir até 9)-->
-|Actividade_1	= <!-- nome da Actividade por ex: Levantamento do Vale do Rio Zambeze-->
-|Local_de_Actividade_1 = <!--adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Vale do Rio Zambeze, Moçambique]] --> 
-|data_inicio_actividade_1 = <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_actividade_1 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} --> 
-
-|Actividade_2	= <!-- nome da Actividade por ex: Levantamento do vale do Rio Zambézia-->
-|Local_de_Actividade_2 = <!--adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Vale do Rio Zambeze, Moçambique]] -->
-|data_inicio_actividade_2 = <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_actividade_2 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Actividade_3	= <!-- nome da Actividade por ex: Levantamento do vale do Rio Zambézia-->
-|Local_de_Actividade_3 = <!--adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Vale do Rio Zambeze, Moçambique]] -->
-|data_inicio_actividade_3 = <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_actividade_3 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Actividade_4	= <!-- nome da Actividade por ex: Levantamento do vale do Rio Zambézia--> 
-|Local_de_Actividade_4 = <!--adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Vale do Rio Zambeze, Moçambique]] -->
-|data_inicio_actividade_4 = <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_actividade_4 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Actividade_5	= <!-- nome da Actividade por ex: Levantamento do vale do Rio Zambézia--> 
-|Local_de_Actividade_5 = <!--adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Vale do Rio Zambeze, Moçambique]] -->
-|data_inicio_actividade_5 = <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_actividade_5 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Actividade_6	= <!-- nome da Actividade por ex: Levantamento do vale do Rio Zambézia-->
-|Local_de_Actividade_6 = <!--adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Vale do Rio Zambeze, Moçambique]] -->
-|data_inicio_actividade_6 = <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_actividade_6 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Actividade_7	= <!-- nome da Actividade por ex: Levantamento do vale do Rio Zambézia-->
-|Local_de_Actividade_7 = <!--adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Vale do Rio Zambeze, Moçambique]] -->
-|data_inicio_actividade_7 = <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_actividade_7 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Actividade_8	= <!-- nome da Actividade por ex: Levantamento do vale do Rio Zambézia-->
-|Local_de_Actividade_8 = <!--adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Vale do Rio Zambeze, Moçambique]] -->
-|data_inicio_actividade_8 = <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_actividade_8 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-|Actividade_9	= <!-- nome da Actividade por ex: Levantamento do vale do Rio Zambézia-->
-|Local_de_Actividade_9 = <!--adicione a Cidade, Distrito, Região ou semelhante, País com um link escolhendo uma das opções disponíveis que já estão georreferenciadas. Caso o local não esteja ainda referenciado na wiki peça através do email do projecto para o local ser adicionado. Ex:[[Vale do Rio Zambeze, Moçambique]] -->
-|data_inicio_actividade_9 = <!-- data de inicio {{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-|data_fim_actividade_9 = <!-- data de fim{{dtext|9|1|1753}} ou {{dtext|||1753}} -->
-
-}}
-
 == Biografia ==
 
 === Dados biográficos ===
@@ -267,6 +68,7 @@ O espólio documental de Eschwege está sob os cuidados do Arquivo de Estado do 
 * Eschwege, Wilhelm Ludwig von. ''Dom Miguel I Usurpator des portugiesischen Thrones'': ein Beitrag zur neusten Geschichte Portugals. Hamburg: Hoffmann und Campe, 1832.
 * Eschwege, Wilhelm Ludwig von. ''Pluto Brasiliensis'': Eine Reihe von Abhandlungen über Brasiliens Gold-, Diamanten- und anderen ... G. Reimer, 1833. http://archive.org/details/plutobrasiliens00eschgoog.
 * Eschwege, Wilhelm Ludwig von. ''Memoria sobre a historia moderna da administração das minas em Portugal''. Lisboa: Academia R. das Sciencias, 1838.
+* Eschwege, Wilhelm Ludwig von. ''Brasilien'': die neue Welt in topographischer, geognostischer, bergmänischer, naturhistorischer, politischer und statistischer Hinsicht während eines elfjährigen Aufenthaltes, von 1810 bis 1821, mit Hinweisung auf die neueren Begebenheiten. Braunschweig: F. Bieweg, 1830. http://archive.org/details/bub_gb_DwwNAAAAIAAJ.
 
 === Projetos ===
 
@@ -279,11 +81,11 @@ No Arquivo Histórico de Obras Públicas, constam os seguintes desenhos manuscri
 
 ==== Arquivo Histórico do Exército, Rio de Janeiro ====
 
-* ''Carta petrográfica e orográfica com um perfil das diferentes rochas e alturas sobre o nível do mar fundada em observações geognósticas e medições barométricas feitas na derrota do Arraial do Tejuco do Serro Frio pelo caminho do Sabaré para Vila Rica por Guilherme Barão d’Eschivge, Sargento Mor do Real Corpo de Engenheiros e Diretor do Real gabinete mineralógico do Rio de Janeiro,Sócio da Academia Real das Sciencias de Lisboa e encarregado das indagações mineralógicas e montanísticas na Capitania de Minas Gerais no ano de 1811.'' (No canto superior direito há uma vista de cidade (Arraial do Tejuco). colorido, nanquim, tinta colorida, aquarela, com nota explicativa, com seta norte, escala em léguas, 89,5cm x 29cm. (AHE  05.26.1133) 
-* ''Carta petrográfica e orográfica com um perfil das diferentes rochas e alturas sobre o nível do mar fundada em observações geognósticas e medições barométricas feitas na derrota de Vila Rica pelo sertão do gentio Botocudo por Guilherme Barão d’Eschivge, Sargento Mor do Real Corpo de Engenheiros e Diretor do Real gabinete mineralógico do Rio de Janeiro, Sócio da Academia Real das Sciencias de Lisboa e encarregado das indagações mineralógicas e montanísticas na Capitania de Minas Gerais no ano de 1811''. colorido, nanquim, tinta colorida, aquarela, com legenda, com tabela de nomes e distâncias, com seta norte, escala em léguas, papel canson telado, bom estado, medindo 94cm x 37cm. (AHE  04.03.1137)
-* ''Mapa Corográfico da Província De Minas Gerais – Autor Cel Barão de Eschevege, 1821.'' Desenhado por Francisco Assis Athaíde, em 1833, colorido, nanquim, tinta colorida, aquarela, escala em léguas, papel canson, telado, restaurado, 108cm x 125cm. (AHE  24.01.3531)
-* ''Carta petrográfica e orográfica com um perfil das diferentes rochas e alturas sobre o nível do mar'' – Autor  Guilherme Barão de Eschevge, 1811. Copiado pelo Cap José Manoel da Silva, em 1831, colorido, nanquim, tinta colorida, aquarela, com nota explicativa, com seta norte, escala em léguas,  117cm x 40,5cm. (AHE  15.03.3485)
-* ''Carta petrográfica e orográfica com um profilo das diferentes rochas, e alturas sobre o nível do mar, fundada em observações geognósticas, e medições barométricas feitas na derrota do Rio de Janeiro para Vila Rica.'' Autor: Sargento Mor Guilherme Barão D’Eschwege, 1811. Colorido, nanquim, tinta colorida, aquarela, com legenda, com nota explicativa, com diagrama de orientação, escala em léguas, papel canson telado, 110,5cm x 37,5cm.  (AHE 05.03.1108)
+* ''Carta petrográfica e orográfica com um perfil das diferentes rochas e alturas sobre o nível do mar fundada em observações geognósticas e medições barométricas feitas na derrota do Arraial do Tejuco do Serro Frio pelo caminho do Sabaré para Vila Rica por Guilherme Barão d’Eschivge, Sargento Mor do Real Corpo de Engenheiros e Diretor do Real gabinete mineralógico do Rio de Janeiro,Sócio da Academia Real das Sciencias de Lisboa e encarregado das indagações mineralógicas e montanísticas na Capitania de Minas Gerais no ano de 1811.'' (No canto superior direito há uma vista de cidade (Arraial do Tejuco). colorido, nanquim, tinta colorida, aquarela, com nota explicativa, com seta norte, escala em léguas, 89,5cm x 29cm<ref>Arquivo Histórico do Exército - Brasil (AHEx). Cota: AHE 05.26.1133</ref>.
+* ''Carta petrográfica e orográfica com um perfil das diferentes rochas e alturas sobre o nível do mar fundada em observações geognósticas e medições barométricas feitas na derrota de Vila Rica pelo sertão do gentio Botocudo por Guilherme Barão d’Eschivge, Sargento Mor do Real Corpo de Engenheiros e Diretor do Real gabinete mineralógico do Rio de Janeiro, Sócio da Academia Real das Sciencias de Lisboa e encarregado das indagações mineralógicas e montanísticas na Capitania de Minas Gerais no ano de 1811''. colorido, nanquim, tinta colorida, aquarela, com legenda, com tabela de nomes e distâncias, com seta norte, escala em léguas, papel canson telado, bom estado, medindo 94cm x 37cm<ref>Arquivo Histórico do Exército - Brasil (AHEx). Cota: AHE 04.03.1137</ref>.
+* ''Mapa Corográfico da Província De Minas Gerais – Autor Cel Barão de Eschevege, 1821.'' Desenhado por Francisco Assis Athaíde, em 1833, colorido, nanquim, tinta colorida, aquarela, escala em léguas, papel canson, telado, restaurado, 108cm x 125cm<ref>Arquivo Histórico do Exército - Brasil (AHEx). Cota: AHE 24.01.3531</ref>.
+* ''Carta petrográfica e orográfica com um perfil das diferentes rochas e alturas sobre o nível do mar'' – Autor  Guilherme Barão de Eschevge, 1811. Copiado pelo Cap José Manoel da Silva, em 1831, colorido, nanquim, tinta colorida, aquarela, com nota explicativa, com seta norte, escala em léguas,  117cm x 40,5cm<ref>Arquivo Histórico do Exército - Brasil (AHEx). Cota: AHE 15.03.3485</ref>.
+* ''Carta petrográfica e orográfica com um profilo das diferentes rochas, e alturas sobre o nível do mar, fundada em observações geognósticas, e medições barométricas feitas na derrota do Rio de Janeiro para Vila Rica.'' Autor: Sargento Mor Guilherme Barão D’Eschwege, 1811. Colorido, nanquim, tinta colorida, aquarela, com legenda, com nota explicativa, com diagrama de orientação, escala em léguas, papel canson telado, 110,5cm x 37,5cm<ref>Arquivo Histórico do Exército - Brasil (AHEx). Cota: AHE 05.03.1108</ref>.
 
 ==== Biblioteca Nacional do Rio de Janeiro ====
 
@@ -309,6 +111,8 @@ No Arquivo Histórico de Obras Públicas, constam os seguintes desenhos manuscri
 
 == Fontes == 
 <!-- Ou seja, as fontes, com links quando possível, que conhecem sobre o assunto. Atenção: Chicago bibliography-->
+
+Arquivo Histórico do Exército - Brasil (AHEx)
 
 === Arquivo Histórico de Obras Públicas ===
 
@@ -361,13 +165,11 @@ No Arquivo Histórico de Obras Públicas, constam os seguintes desenhos manuscri
 
 * [[Renataaraujo6|Renata Araujo]]
 * [[Pedro Palazzo]]
+* [[Isabel Boavida]]
 
 == Financiamento ==
 
-Fundos nacionais através da FCT -- Fundação para a Ciência e a
-Tecnologia, I.P., no âmbito do projeto TechNetEMPIRE \| Redes
-técnico-científicas na formação do ambiente construído no Império
-português (1647-1871) PTDC/ART-DAQ/31959/2017
+Fundos nacionais através da FCT -- Fundação para a Ciência e a Tecnologia, I.P., no âmbito do projeto TechNetEMPIRE \| Redes técnico-científicas na formação do ambiente construído no Império português (1647-1871) PTDC/ART-DAQ/31959/2017
 <!--Acrescentar as referências requeridas pelos vossos contratos, bolsas, etc. -->
 
 ==DOI==
