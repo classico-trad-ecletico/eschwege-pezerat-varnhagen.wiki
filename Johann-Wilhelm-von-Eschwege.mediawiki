@@ -118,11 +118,6 @@ Arquivo Histórico do Exército - Brasil (AHEx)
 
 * (Fundo) PT/AHMOP/RFFA/45 Reais Ferrarias da Foz do Alge, 1802 a 1849-03-12, 78 livros, 29 processos, microfilmado. <https://arquivohistorico.sgeconomia.gov.pt/details?id=571&detailsType=Description> Série 45: Recibos de viáticos do Intendente-Geral de Minas e Metais do Reino, Barão de Eschwege, 1825-03-05 a 1828-06-11, Microfilme bobine 31, imagem 512. <https://arquivohistorico.sgeconomia.gov.pt/details?id=1040&detailsType=Description>
 
-<!--
-  -=== Nome do arquivo por extenso ===
-  -Cota com sigla
--->
-
 == Bibliografia ==
 <!-- Ou seja, a bibliografia, com links quando possível, que conhecem sobre o assunto. Atenção: Chicago bibliography-->
 
@@ -177,9 +172,12 @@ Fundos nacionais através da FCT -- Fundação para a Ciência e a Tecnologia, I
 
 ==Citar este artigo==
 
+<!--
 * {{FULLPAGENAME}} (última modificação: {{REVISIONDAY2}}/{{REVISIONMONTH}}/{{REVISIONYEAR}}). ''{{SITENAME}}''. Visitado em {{CURRENTDAY2}} de {{CURRENTMONTHNAME}} de {{CURRENTYEAR}}, em {{fullurl:{{FULLPAGENAME}}}}
 
 {{DEFAULTSORT: Guilherme de Eschwege}}
+-->
+
 [[Categoria: Pessoas]] 
 [[Categoria: Activos Século XIX]] 
 [[Categoria: Alemanha]]
